@@ -15,8 +15,7 @@ monochrome card: 720 × 348 green pixels, GW-BASIC 3.10, and the pace of an
 
 For macOS 13 or later, Apple silicon or Intel.
 
-1. Download `GW-BASIC-1.0.dmg` from the
-   [latest release](../../releases/latest).
+1. Download [GW-BASIC-1.0.dmg](../../raw/main/GW-BASIC-1.0.dmg).
 2. Open it and drag **GW-BASIC** onto **Applications**.
 3. The first time, macOS may refuse to open the app. Go to System Settings,
    Privacy & Security, and click **Open Anyway**.
