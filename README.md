@@ -1,0 +1,40 @@
+# BASIC Nostalgia
+
+**GW-BASIC as it ran on a 1980s Tulip PC, as an app for the Mac.**
+
+![The start screen: GW-BASIC 3.10 for the Tulip pc, 60300 bytes free, Ok](docs/images/start.png)
+
+`Ok`
+
+GW-BASIC was the BASIC that came with MS-DOS computers in the 1980s. This
+app brings it back as it looked and behaved on a Tulip PC with a Hercules
+monochrome card: 720 × 348 green pixels, GW-BASIC 3.10, and the pace of an
+8 MHz processor. Programs written for it run again.
+
+## Install
+
+For macOS 13 or later, Apple silicon or Intel.
+
+1. Download `GW-BASIC-1.0.dmg` from the
+   [latest release](../../releases/latest).
+2. Open it and drag **GW-BASIC** onto **Applications**.
+3. The first time, macOS may refuse to open the app. Go to System Settings,
+   Privacy & Security, and click **Open Anyway**.
+
+## Keys
+
+| Action | Key |
+|---|---|
+| Load a program | ⌘O |
+| Save a program | ⌘S |
+| Run | ⌘R or F2 |
+| Stop | ⌘. |
+| Slower, faster | ⌘[ and ⌘] |
+
+---
+
+GW-BASIC is a name of Microsoft. This app is not affiliated with Microsoft or
+with the former Tulip Computers. Its arithmetic is based on the GW-BASIC
+source that Microsoft published under the MIT license; see
+[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). The app is free to use and
+comes without warranty.
