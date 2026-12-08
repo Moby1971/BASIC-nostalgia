@@ -32,9 +32,9 @@ For macOS 13 or later, Apple silicon or Intel.
 
 ## Demo BASIC programs
 
-| Program | What it is |
+| Program | Instructions |
 |---|---|
-| [PAC-MAN.BAS](programs/PAC-MAN.BAS) | A maze game |
+| [PAC-MAN.BAS](programs/PAC-MAN.BAS) | The classic maze game. Cursor keys to move, P to pause, Esc to stop. |
 
 Download a program, load it with ⌘O and run it with ⌘R.
 
