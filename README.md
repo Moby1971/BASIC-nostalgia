@@ -36,6 +36,7 @@ For macOS 13 or later, on a Mac with Apple silicon.
 |---|---|
 | [PAC-MAN.BAS](programs/PAC-MAN.BAS) | The classic maze game. Cursor keys to move, P to pause, Esc to stop. |
 | [SLOTMACHINE.bas](programs/SLOTMACHINE.bas) | A slot machine. S to start, G to gamble, W to take the win, Esc to stop. |
+| [CLOCK.bas](programs/CLOCK.bas) | An analog clock. Enter to keep the current time, any key to stop. |
 
 Download a program, load it with ⌘O and run it with ⌘R.
 
