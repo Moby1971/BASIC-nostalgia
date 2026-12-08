@@ -13,9 +13,9 @@ monochrome card: 720 × 348 green pixels, GW-BASIC 3.10, and the pace of an
 
 ## Install
 
-For macOS 13 or later, Apple silicon or Intel.
+For macOS 13 or later, on a Mac with Apple silicon.
 
-1. Download [GW-BASIC-1.0.dmg](../../raw/main/GW-BASIC-1.0.dmg).
+1. Download [GW-BASIC-1.1.dmg](../../raw/main/GW-BASIC-1.1.dmg).
 2. Open it and drag **GW-BASIC** onto **Applications**.
 3. The first time, macOS may refuse to open the app. Go to System Settings,
    Privacy & Security, and click **Open Anyway**.
@@ -35,6 +35,7 @@ For macOS 13 or later, Apple silicon or Intel.
 | Program | Instructions |
 |---|---|
 | [PAC-MAN.BAS](programs/PAC-MAN.BAS) | The classic maze game. Cursor keys to move, P to pause, Esc to stop. |
+| [SLOTMACHINE.bas](programs/SLOTMACHINE.bas) | A slot machine. S to start, G to gamble, W to take the win, Esc to stop. |
 
 Download a program, load it with ⌘O and run it with ⌘R.
 
