@@ -1,6 +1,7 @@
 1000 '--------------------------------------------------------------------------
 1010 :
 1020 '       P A C K M A N   2
+1021 '       GUSTAV STRIJKERS
 1025 '       AFGEMAAKTE VERSIE VAN GUSSOFT2\PACKMAN.BAS
 1026 '       TOETSEN: 4 6 8 2 OF DE PIJLTJES, P = PAUZE, ESC = STOPPEN
 1027 '       DOOR DE OPENING IN DE ZIJWAND KOM JE AAN DE OVERKANT WEER BINNEN
