@@ -39,6 +39,7 @@ For macOS 13 or later, on a Mac with Apple silicon.
 | [CLOCK.bas](programs/CLOCK.bas) | An analog clock. Enter to keep the current time, any key to stop. |
 | [ROULETTE.BAS](programs/ROULETTE.BAS) | A roulette table for one or two players. Choose a bet by its number, 0 when done, 16 to quit. |
 | [MUUR.BAS](programs/MUUR.BAS) | A bat and ball game against a wall of blocks. Cursor keys move the bat, space serves, Esc ends. |
+| [TULIP-JUMP.BAS](programs/TULIP-JUMP.BAS) | A run and jump game: pick the tulips, mind the snails. Cursor keys run and stop, space jumps, Esc ends. |
 
 Download a program, load it with ⌘O and run it with ⌘R.
 
