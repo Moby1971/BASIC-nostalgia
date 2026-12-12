@@ -38,6 +38,7 @@ For macOS 13 or later, on a Mac with Apple silicon.
 | [SLOTMACHINE.bas](programs/SLOTMACHINE.bas) | A slot machine. S to start, G to gamble, W to take the win, Esc to stop. |
 | [CLOCK.bas](programs/CLOCK.bas) | An analog clock. Enter to keep the current time, any key to stop. |
 | [ROULETTE.BAS](programs/ROULETTE.BAS) | A roulette table for one or two players. Choose a bet by its number, 0 when done, 16 to quit. |
+| [MUUR.BAS](programs/MUUR.BAS) | A bat and ball game against a wall of blocks. Cursor keys move the bat, space serves, Esc ends. |
 
 Download a program, load it with ⌘O and run it with ⌘R.
 
