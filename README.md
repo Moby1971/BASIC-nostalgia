@@ -41,6 +41,7 @@ For macOS 13 or later, on a Mac with Apple silicon.
 | [MUUR.BAS](programs/MUUR.BAS) | A bat and ball game against a wall of blocks. Cursor keys move the bat, space serves, Esc ends. |
 | [TULIP-JUMP.BAS](programs/TULIP-JUMP.BAS) | A run and jump game: pick the tulips, mind the snails. Cursor keys run and stop, space jumps, Esc ends. |
 | [ONTHOUD.BAS](programs/ONTHOUD.BAS) | A memory game. Enter 1 or 2 players, watch the letters, then type them in the same order. |
+| [TELEFOON.BAS](programs/TELEFOON.BAS) | A rotary telephone. Type digits to turn the dial; two seconds after the last one it rings. Any key stops the ringing, Esc ends. |
 
 Download a program, load it with ⌘O and run it with ⌘R.
 
