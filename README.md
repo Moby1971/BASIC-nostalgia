@@ -42,6 +42,9 @@ For macOS 13 or later, on a Mac with Apple silicon.
 | [TULIP-JUMP.BAS](programs/TULIP-JUMP.BAS) | A run and jump game: pick the tulips, mind the snails. Cursor keys run and stop, space jumps, Esc ends. |
 | [ONTHOUD.BAS](programs/ONTHOUD.BAS) | A memory game. Enter 1 or 2 players, watch the letters, then type them in the same order. |
 | [TELEFOON.BAS](programs/TELEFOON.BAS) | A rotary telephone. Type digits to turn the dial; two seconds after the last one it rings. Any key stops the ringing, Esc ends. |
+| [4OPRIJ.BAS](programs/4OPRIJ.BAS) | Four in a row for two players. Type a column number and Enter, Esc ends. |
+| [BOOG.BAS](programs/BOOG.BAS) | An archery game. Space stops the wind, space draws the bow, space again lets the arrow go; Esc ends. |
+| [PASCAL.BAS](programs/PASCAL.BAS) | Pascal's triangle as a demonstration of chance: balls fall through rows of pins into six bins. Esc ends. |
 
 Download a program, load it with ⌘O and run it with ⌘R.
 
