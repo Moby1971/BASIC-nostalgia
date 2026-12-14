@@ -47,6 +47,7 @@ For macOS 13 or later, on a Mac with Apple silicon.
 | [PASCAL.BAS](programs/PASCAL.BAS) | Pascal's triangle as a demonstration of chance: balls fall through rows of pins into six bins. Esc ends. |
 | [TENNIS.BAS](programs/TENNIS.BAS) | The classic bat and ball game against the computer, first to 10. Cursor up and down move the bat, space stops it and serves, Esc ends. |
 | [VERDEDIG.BAS](programs/VERDEDIG.BAS) | Defend the ground: shoot the falling rocks before they land. Cursor left and right move the rocket, space fires, Esc ends. |
+| [ACCIDENT.BAS](programs/ACCIDENT.BAS) | Steer a racing car past people, cones, rocks and barriers, and pick up fuel on the way. Cursor left and right steer, space goes straight on, Esc ends. |
 
 Download a program, load it with ⌘O and run it with ⌘R.
 
