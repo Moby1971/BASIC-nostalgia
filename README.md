@@ -48,6 +48,7 @@ For macOS 13 or later, on a Mac with Apple silicon.
 | [TENNIS.BAS](programs/TENNIS.BAS) | The classic bat and ball game against the computer, first to 10. Cursor up and down move the bat, space stops it and serves, Esc ends. |
 | [VERDEDIG.BAS](programs/VERDEDIG.BAS) | Defend the ground: shoot the falling rocks before they land. Cursor left and right move the rocket, space fires, Esc ends. |
 | [ACCIDENT.BAS](programs/ACCIDENT.BAS) | Steer a racing car past people, cones, rocks and barriers, and pick up fuel on the way. Cursor left and right steer, space goes straight on, Esc ends. |
+| [BLACKJACK.BAS](programs/BLACKJACK.BAS) | Blackjack against the house on a text-mode card table, with doubling, splitting, insurance and a dealer who comments on every hand. Type the bet and Enter; H hits, Enter stands, D doubles, S splits, Esc ends. |
 
 Download a program, load it with ⌘O and run it with ⌘R.
 
