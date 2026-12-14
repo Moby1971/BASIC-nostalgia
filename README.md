@@ -49,6 +49,7 @@ For macOS 13 or later, on a Mac with Apple silicon.
 | [VERDEDIG.BAS](programs/VERDEDIG.BAS) | Defend the ground: shoot the falling rocks before they land. Cursor left and right move the rocket, space fires, Esc ends. |
 | [ACCIDENT.BAS](programs/ACCIDENT.BAS) | Steer a racing car past people, cones, rocks and barriers, and pick up fuel on the way. Cursor left and right steer, space goes straight on, Esc ends. |
 | [BLACKJACK.BAS](programs/BLACKJACK.BAS) | Blackjack against the house on a text-mode card table, with doubling, splitting, insurance and a dealer who comments on every hand. Type the bet and Enter; H hits, Enter stands, D doubles, S splits, Esc ends. |
+| [BACCARA.BAS](programs/BACCARA.BAS) | Card game against the bank for one or two players: the score closest to 9 wins. Type a bet and Enter, Y/N for a third card, Esc ends. |
 
 Download a program, load it with ⌘O and run it with ⌘R.
 
