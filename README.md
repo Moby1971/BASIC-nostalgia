@@ -45,6 +45,8 @@ For macOS 13 or later, on a Mac with Apple silicon.
 | [4OPRIJ.BAS](programs/4OPRIJ.BAS) | Four in a row for two players. Type a column number and Enter, Esc ends. |
 | [BOOG.BAS](programs/BOOG.BAS) | An archery game. Space stops the wind, space draws the bow, space again lets the arrow go; Esc ends. |
 | [PASCAL.BAS](programs/PASCAL.BAS) | Pascal's triangle as a demonstration of chance: balls fall through rows of pins into six bins. Esc ends. |
+| [TENNIS.BAS](programs/TENNIS.BAS) | The classic bat and ball game against the computer, first to 10. Cursor up and down move the bat, space stops it and serves, Esc ends. |
+| [VERDEDIG.BAS](programs/VERDEDIG.BAS) | Defend the ground: shoot the falling rocks before they land. Cursor left and right move the rocket, space fires, Esc ends. |
 
 Download a program, load it with ⌘O and run it with ⌘R.
 
