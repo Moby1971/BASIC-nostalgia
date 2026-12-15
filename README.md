@@ -32,32 +32,26 @@ For macOS 13 or later, on a Mac with Apple silicon.
 
 ## Demo BASIC programs
 
-| PAC-MAN | HELI |
-|---|---|
-| ![PAC-MAN.BAS: the maze with dots, ghosts and the score line](docs/images/pac-man.png) | ![HELI.BAS: the helicopter over a field with two waving people, a bird in the air](docs/images/heli.png) |
-| **TULIP-JUMP** | **MUUR** |
-| ![TULIP-JUMP.BAS: a garden with platforms, tulips, a snail and the gate](docs/images/tulip-jump.png) | ![MUUR.BAS: the ball between the bat and the wall of blocks](docs/images/muur.png) |
-
-| Program | Instructions |
-|---|---|
-| [PAC-MAN.BAS](programs/PAC-MAN.BAS) | The classic maze game. Cursor keys to move, P to pause, Esc to stop. |
-| [SLOTMACHINE.bas](programs/SLOTMACHINE.bas) | A slot machine. S to start, G to gamble, W to take the win, Esc to stop. |
-| [CLOCK.bas](programs/CLOCK.bas) | An analog clock. Enter to keep the current time, any key to stop. |
-| [ROULETTE.BAS](programs/ROULETTE.BAS) | A roulette table for one or two players. Choose a bet by its number, 0 when done, 16 to quit. |
-| [MUUR.BAS](programs/MUUR.BAS) | A bat and ball game against a wall of blocks. Cursor keys move the bat, space serves, Esc ends. |
-| [TULIP-JUMP.BAS](programs/TULIP-JUMP.BAS) | A run and jump game: pick the tulips, mind the snails. Cursor keys run and stop, space jumps, Esc ends. |
-| [ONTHOUD.BAS](programs/ONTHOUD.BAS) | A memory game. Enter 1 or 2 players, watch the letters, then type them in the same order. |
-| [TELEFOON.BAS](programs/TELEFOON.BAS) | A rotary telephone. Type digits to turn the dial; two seconds after the last one it rings. Any key stops the ringing, Esc ends. |
-| [4OPRIJ.BAS](programs/4OPRIJ.BAS) | Four in a row for two players. Type a column number and Enter, Esc ends. |
-| [BOOG.BAS](programs/BOOG.BAS) | An archery game. Space stops the wind, space draws the bow, space again lets the arrow go; Esc ends. |
-| [PASCAL.BAS](programs/PASCAL.BAS) | Pascal's triangle as a demonstration of chance: balls fall through rows of pins into six bins. Esc ends. |
-| [TENNIS.BAS](programs/TENNIS.BAS) | The classic bat and ball game against the computer, first to 10. Cursor up and down move the bat, space stops it and serves, Esc ends. |
-| [VERDEDIG.BAS](programs/VERDEDIG.BAS) | Defend the ground: shoot the falling rocks before they land. Cursor left and right move the rocket, space fires, Esc ends. |
-| [ACCIDENT.BAS](programs/ACCIDENT.BAS) | Steer a racing car past people, cones, rocks and barriers, and pick up fuel on the way. Cursor left and right steer, space goes straight on, Esc ends. |
-| [BLACKJACK.BAS](programs/BLACKJACK.BAS) | Blackjack against the house on a text-mode card table, with doubling, splitting, insurance and a dealer who comments on every hand. Type the bet and Enter; H hits, Enter stands, D doubles, S splits, Esc ends. |
-| [BACCARA.BAS](programs/BACCARA.BAS) | Punto banco, the casino baccarat, for one or two players: bet on the punto hand, the banco hand or a tie, the cards are drawn by the fixed rules from an eight-deck shoe. P, B or T, then the bet and Enter; Esc ends. |
-| [HELI.BAS](programs/HELI.BAS) | A rescue flight: land beside the waving people, take up to three on board and set them down on the roof pad of the base before the fuel runs out. Mind the trees, the birds and the thunder. 8 2 4 6 or the cursor keys fly, 5 hovers, Esc ends. |
-| [SPRINGTN.BAS](programs/SPRINGTN.BAS) | A stunt car jumps over a row of barrels. Press cursor left and right in turn as fast as you can for speed, space to jump at the end of the ramp; every jump adds a barrel. Esc ends. |
+| Program | | Instructions |
+|---|---|---|
+| [PAC-MAN.BAS](programs/PAC-MAN.BAS) | [<img src="docs/images/pac-man.png" width="120" alt="PAC-MAN.BAS: the maze with dots and ghosts">](docs/images/pac-man.png) | The classic maze game. Cursor keys to move, P to pause, Esc to stop. |
+| [SLOTMACHINE.bas](programs/SLOTMACHINE.bas) | [<img src="docs/images/slotmachine.png" width="120" alt="SLOTMACHINE.bas: the reels turning">](docs/images/slotmachine.png) | A slot machine. S to start, G to gamble, W to take the win, Esc to stop. |
+| [CLOCK.bas](programs/CLOCK.bas) | [<img src="docs/images/clock.png" width="120" alt="CLOCK.bas: the clock face">](docs/images/clock.png) | An analog clock. Enter to keep the current time, any key to stop. |
+| [ROULETTE.BAS](programs/ROULETTE.BAS) | [<img src="docs/images/roulette.png" width="120" alt="ROULETTE.BAS: the table after a spin">](docs/images/roulette.png) | A roulette table for one or two players. Choose a bet by its number, 0 when done, 16 to quit. |
+| [MUUR.BAS](programs/MUUR.BAS) | [<img src="docs/images/muur.png" width="120" alt="MUUR.BAS: the ball between the bat and the wall">](docs/images/muur.png) | A bat and ball game against a wall of blocks. Cursor keys move the bat, space serves, Esc ends. |
+| [TULIP-JUMP.BAS](programs/TULIP-JUMP.BAS) | [<img src="docs/images/tulip-jump.png" width="120" alt="TULIP-JUMP.BAS: a garden with platforms, tulips and a snail">](docs/images/tulip-jump.png) | A run and jump game: pick the tulips, mind the snails. Cursor keys run and stop, space jumps, Esc ends. |
+| [ONTHOUD.BAS](programs/ONTHOUD.BAS) | [<img src="docs/images/onthoud.png" width="120" alt="ONTHOUD.BAS: a large letter on the board">](docs/images/onthoud.png) | A memory game. Enter 1 or 2 players, watch the letters, then type them in the same order. |
+| [TELEFOON.BAS](programs/TELEFOON.BAS) | [<img src="docs/images/telefoon.png" width="120" alt="TELEFOON.BAS: the telephone with its dial">](docs/images/telefoon.png) | A rotary telephone. Type digits to turn the dial; two seconds after the last one it rings. Any key stops the ringing, Esc ends. |
+| [4OPRIJ.BAS](programs/4OPRIJ.BAS) | [<img src="docs/images/4oprij.png" width="120" alt="4OPRIJ.BAS: the board with four pieces">](docs/images/4oprij.png) | Four in a row for two players. Type a column number and Enter, Esc ends. |
+| [BOOG.BAS](programs/BOOG.BAS) | [<img src="docs/images/boog.png" width="120" alt="BOOG.BAS: the arrow on its way to the target">](docs/images/boog.png) | An archery game. Space stops the wind, space draws the bow, space again lets the arrow go; Esc ends. |
+| [PASCAL.BAS](programs/PASCAL.BAS) | [<img src="docs/images/pascal.png" width="120" alt="PASCAL.BAS: a ball falling through the pins">](docs/images/pascal.png) | Pascal's triangle as a demonstration of chance: balls fall through rows of pins into six bins. Esc ends. |
+| [TENNIS.BAS](programs/TENNIS.BAS) | [<img src="docs/images/tennis.png" width="120" alt="TENNIS.BAS: the ball in play">](docs/images/tennis.png) | The classic bat and ball game against the computer, first to 10. Cursor up and down move the bat, space stops it and serves, Esc ends. |
+| [VERDEDIG.BAS](programs/VERDEDIG.BAS) | [<img src="docs/images/verdedig.png" width="120" alt="VERDEDIG.BAS: rocks falling toward the rocket">](docs/images/verdedig.png) | Defend the ground: shoot the falling rocks before they land. Cursor left and right move the rocket, space fires, Esc ends. |
+| [ACCIDENT.BAS](programs/ACCIDENT.BAS) | [<img src="docs/images/accident.png" width="120" alt="ACCIDENT.BAS: the racing car and a cone on the road">](docs/images/accident.png) | Steer a racing car past people, cones, rocks and barriers, and pick up fuel on the way. Cursor left and right steer, space goes straight on, Esc ends. |
+| [BLACKJACK.BAS](programs/BLACKJACK.BAS) | [<img src="docs/images/blackjack.png" width="120" alt="BLACKJACK.BAS: the cards on the table">](docs/images/blackjack.png) | Blackjack against the house on a text-mode card table, with doubling, splitting, insurance and a dealer who comments on every hand. Type the bet and Enter; H hits, Enter stands, D doubles, S splits, Esc ends. |
+| [BACCARA.BAS](programs/BACCARA.BAS) | [<img src="docs/images/baccara.png" width="120" alt="BACCARA.BAS: the two hands turned up">](docs/images/baccara.png) | Punto banco, the casino baccarat, for one or two players: bet on the punto hand, the banco hand or a tie, the cards are drawn by the fixed rules from an eight-deck shoe. P, B or T, then the bet and Enter; Esc ends. |
+| [HELI.BAS](programs/HELI.BAS) | [<img src="docs/images/heli.png" width="120" alt="HELI.BAS: the helicopter over a field with waving people">](docs/images/heli.png) | A rescue flight: land beside the waving people, take up to three on board and set them down on the roof pad of the base before the fuel runs out. Mind the trees, the birds and the thunder. 8 2 4 6 or the cursor keys fly, 5 hovers, Esc ends. |
+| [SPRINGTN.BAS](programs/SPRINGTN.BAS) | [<img src="docs/images/springtn.png" width="120" alt="SPRINGTN.BAS: the car in the air over a barrel">](docs/images/springtn.png) | A stunt car jumps over a row of barrels. Press cursor left and right in turn as fast as you can for speed, space to jump at the end of the ramp; every jump adds a barrel. Esc ends. |
 
 Download a program, load it with ⌘O and run it with ⌘R.
 
