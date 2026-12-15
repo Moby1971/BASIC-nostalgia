@@ -57,6 +57,7 @@ For macOS 13 or later, on a Mac with Apple silicon.
 | [BLACKJACK.BAS](programs/BLACKJACK.BAS) | Blackjack against the house on a text-mode card table, with doubling, splitting, insurance and a dealer who comments on every hand. Type the bet and Enter; H hits, Enter stands, D doubles, S splits, Esc ends. |
 | [BACCARA.BAS](programs/BACCARA.BAS) | Punto banco, the casino baccarat, for one or two players: bet on the punto hand, the banco hand or a tie, the cards are drawn by the fixed rules from an eight-deck shoe. P, B or T, then the bet and Enter; Esc ends. |
 | [HELI.BAS](programs/HELI.BAS) | A rescue flight: land beside the waving people, take up to three on board and set them down on the roof pad of the base before the fuel runs out. Mind the trees, the birds and the thunder. 8 2 4 6 or the cursor keys fly, 5 hovers, Esc ends. |
+| [SPRINGTN.BAS](programs/SPRINGTN.BAS) | A stunt car jumps over a row of barrels. Press cursor left and right in turn as fast as you can for speed, space to jump at the end of the ramp; every jump adds a barrel. Esc ends. |
 
 Download a program, load it with ⌘O and run it with ⌘R.
 
