@@ -32,7 +32,7 @@ For macOS 13 or later, on a Mac with Apple silicon.
 
 ## Demo BASIC programs
 
-| Program | | Instructions |
+| Program | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Instructions |
 |---|---|---|
 | [PAC-MAN.BAS](programs/PAC-MAN.BAS) | [<img src="docs/images/pac-man.png" width="120" alt="PAC-MAN.BAS: the maze with dots and ghosts">](docs/images/pac-man.png) | The classic maze game. Cursor keys to move, P to pause, Esc to stop. |
 | [SLOTMACHINE.bas](programs/SLOTMACHINE.bas) | [<img src="docs/images/slotmachine.png" width="120" alt="SLOTMACHINE.bas: the reels turning">](docs/images/slotmachine.png) | A slot machine. S to start, G to gamble, W to take the win, Esc to stop. |
