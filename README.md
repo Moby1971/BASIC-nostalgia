@@ -32,6 +32,12 @@ For macOS 13 or later, on a Mac with Apple silicon.
 
 ## Demo BASIC programs
 
+| PAC-MAN | HELI |
+|---|---|
+| ![PAC-MAN.BAS: the maze with dots, ghosts and the score line](docs/images/pac-man.png) | ![HELI.BAS: the helicopter over a field with two waving people, a bird in the air](docs/images/heli.png) |
+| **TULIP-JUMP** | **MUUR** |
+| ![TULIP-JUMP.BAS: a garden with platforms, tulips, a snail and the gate](docs/images/tulip-jump.png) | ![MUUR.BAS: the ball between the bat and the wall of blocks](docs/images/muur.png) |
+
 | Program | Instructions |
 |---|---|
 | [PAC-MAN.BAS](programs/PAC-MAN.BAS) | The classic maze game. Cursor keys to move, P to pause, Esc to stop. |
