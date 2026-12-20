@@ -11,11 +11,16 @@ app brings it back as it looked and behaved on a Tulip PC with a Hercules
 monochrome card: 720 × 348 green pixels, GW-BASIC 3.10, and the pace of an
 8 MHz processor. Programs written for it run again.
 
+With a CGA or EGA card (menu GW-BASIC > Display adapter) it is GW-BASIC 3.23
+in color.
+
+![The start screen with the EGA card: GW-BASIC 3.23, 60300 bytes free, Ok](docs/images/start-ega.png)
+
 ## Install
 
 For macOS 13 or later, on a Mac with Apple silicon.
 
-1. Download [GW-BASIC-2.3.dmg](../../raw/main/GW-BASIC-2.3.dmg).
+1. Download [GW-BASIC-2.4.dmg](../../raw/main/GW-BASIC-2.4.dmg).
 2. Open it and drag **GW-BASIC** onto **Applications**.
 3. The first time, macOS may refuse to open the app. Go to System Settings,
    Privacy & Security, and click **Open Anyway**.
