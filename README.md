@@ -20,7 +20,7 @@ in color.
 
 For macOS 13 or later, on a Mac with Apple silicon.
 
-1. Download [GW-BASIC-2.4.dmg](../../raw/main/GW-BASIC-2.4.dmg).
+1. Download [GW-BASIC-2.5.dmg](../../raw/main/GW-BASIC-2.5.dmg).
 2. Open it and drag **GW-BASIC** onto **Applications**.
 3. The first time, macOS may refuse to open the app. Go to System Settings,
    Privacy & Security, and click **Open Anyway**.
