@@ -1,6 +1,6 @@
 100 '------------------------------------------------------------------------
 101 :
-102 '   SPRING OVER DE TONNEN
+102 '   SPRING OVER DE TONNEN   -   GUSTAV STRIJKERS
 103 '   COLOR VERSION FOR THE EGA CARD: SCREEN 9, 640 X 350 DOTS, 16 COLORS
 104 '------------------------------------------------------------------------
 105 '   NEEDS AN EGA CARD (IN THE MAC APP: MENU DISPLAY ADAPTER, EGA)
